@@ -1,4 +1,6 @@
-# The wiki is WIP
+**The wiki is WIP**
+***
+
 ## Welcome to the BB-Lib wiki!
 
 This wiki is where you can find everything you need to know about BB-Lib's features, usage, behavior, and contributing. If you are looking for a less comprehensive guide see the [README](https://github.com/FTC-24180/BB-Lib/blob/master/README.md).
